@@ -27,7 +27,7 @@
     "license": "GPL-3.0-or-later",
     "type": "module",
     "engines": {
-        "node": ">=22"
+        "node": ">=22.19.0"
     },
     "scripts": {
         "start": "tsx src/index.ts",
@@ -39,7 +39,7 @@
         "format:check": "prettier --check ."
     },
     "dependencies": {
-        "@pkcprotocol/pkc-js": "0.0.163",
+        "@pkcprotocol/pkc-js": "0.0.172",
         "tsx": "4.23.15",
         "undici": "8.12.3",
         "zod": "4.3.5"
