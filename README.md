@@ -20,11 +20,11 @@ If the problem is the post's link (not an image, too large, a host outside `allo
 
 - A bitsocial daemon (bitsocial-cli) running the community, reachable over pkc RPC. Running the bot on the same machine needs no RPC auth key.
 - The [Immich machine-learning container](https://github.com/immich-app/immich/tree/main/machine-learning) as model server, which serves CLIP/SigLIP models on CPU. `deploy/docker-compose.yml` runs it on `127.0.0.1:3003` with the recommended model preloaded. It needs about 1 GB RAM, 1 GB disk and no GPU. One image takes about 0.1 s on a modern CPU.
-- Node.js 22+.
+- Node.js 22.19+.
 
 ## Set it up for your own community
 
-You need to own the community (it runs on your bitsocial daemon) and be able to run Docker and Node.js 22+ on the same machine. The bot can also run elsewhere and reach the daemon over RPC with its auth key (`ws://host:9138/<auth-key>`), but the model server should sit next to the bot.
+You need to own the community (it runs on your bitsocial daemon) and be able to run Docker and Node.js 22.19+ on the same machine. The bot can also run elsewhere and reach the daemon over RPC with its auth key (`ws://host:9138/<auth-key>`), but the model server should sit next to the bot.
 
 ### 1. Start the model server
 
