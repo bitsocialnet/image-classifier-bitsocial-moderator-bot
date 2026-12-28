@@ -42,12 +42,18 @@
         "@pkcprotocol/pkc-js": "0.0.194",
         "tsx": "4.23.15",
         "undici": "8.12.3",
-        "zod": "4.3.5"
+        "zod": "4.6.7"
+    },
+    "overrides": {
+        "@pkcprotocol/pkc-js": {
+            "node-forge": "1.5.0",
+            "probe-image-size": "7.5.0"
+        }
     },
     "devDependencies": {
         "@types/node": "22.20.5",
         "prettier": "3.8.1",
         "typescript": "7.0.2",
-        "vitest": "4.1.10"
+        "vitest": "4.1.12"
     }
 }
